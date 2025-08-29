@@ -1,0 +1,124 @@
+{
+  "project_info": {
+    "project_number": "515804502893",
+    "project_id": "lumine-ff425",
+    "storage_bucket": "lumine-ff425.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515804502893:android:52e85336719334c8fe5864",
+        "android_client_info": {
+          "package_name": "com.example.fitness_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmKfUpyoEVeLryEYQJPs9UEUvkf1KllBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515804502893:android:ff39dd16913fc6b4fe5864",
+        "android_client_info": {
+          "package_name": "com.example.fitness_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmKfUpyoEVeLryEYQJPs9UEUvkf1KllBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515804502893:android:87830d2aff74e71ffe5864",
+        "android_client_info": {
+          "package_name": "com.example.lumine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmKfUpyoEVeLryEYQJPs9UEUvkf1KllBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515804502893:android:344f80eaeb39491bfe5864",
+        "android_client_info": {
+          "package_name": "com.example.pp_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmKfUpyoEVeLryEYQJPs9UEUvkf1KllBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515804502893:android:9b658d9949be5416fe5864",
+        "android_client_info": {
+          "package_name": "com.example.puremart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmKfUpyoEVeLryEYQJPs9UEUvkf1KllBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515804502893:android:9f2717953d3f7f50fe5864",
+        "android_client_info": {
+          "package_name": "com.example.uni_man"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmKfUpyoEVeLryEYQJPs9UEUvkf1KllBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
